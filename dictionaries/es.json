@@ -1,0 +1,218 @@
+{
+  "topBar": {
+    "tagline": "Transformando las Operaciones de Imagen Médica a Través de la Excelencia Estratégica"
+  },
+  "nav": {
+    "services": "Servicios",
+    "methodology": "Metodología",
+    "insights": "Perspectivas",
+    "about": "Nosotros",
+    "contact": "Contacto",
+    "cta": "Agendar Consulta"
+  },
+  "hero": {
+    "subtitle": "Estrategia y Operaciones de Imagen Médica",
+    "titleStart": "Consultoría Estratégica en",
+    "titleHighlight": "Imagen",
+    "titleEnd": "Médica",
+    "description": "Optimizando flujos de trabajo, mejorando la productividad y potenciando el rendimiento financiero en departamentos de imagen médica y redes de salud.",
+    "cta1": "Reservar una Llamada",
+    "cta2": "Descargar Declaración de Capacidades",
+    "imageAlt": "Reunión estratégica entre ejecutivos de salud"
+  },
+  "problems": {
+    "title": "Los Desafíos Operacionales de los Centros de Imagen",
+    "subtitle": "Los servicios de diagnóstico por imágenes operan en entornos de alta complejidad, donde la gestión de capacidad instalada, la variabilidad de la demanda y la presión financiera pueden afectar significativamente su eficiencia y rentabilidad.",
+    "learnMore": "Leer Más",
+    "items": [
+      {
+        "title": "Flujos Ineficientes",
+        "description": "Procesos fragmentados y tiempos de espera"
+      },
+      {
+        "title": "Capacidad Subutilizada",
+        "description": "Inactividad por mala planificación operativa."
+      },
+      {
+        "title": "Fuga de Ingresos y falta de KPIs",
+        "description": "El seguimiento de ingresos y KPIs previene pérdidas y mejora la gestión operativa."
+      }
+    ]
+  },
+  "services": {
+    "title": "Lo Que Hacemos",
+    "subtitle": "Nuestros servicios resuelven desafíos operacionales, generando resultados medibles en estrategia, operaciones y rendimiento.",
+    "viewAll": "Ver Todos los Servicios",
+    "learnMore": "Leer Más",
+    "items": [
+      {
+        "title": "Optimización de Flujos de Trabajo",
+        "description": "Revisión de datos y mapeo de flujos de trabajo"
+      },
+      {
+        "title": "Rendimiento Operacional y Sistemas KPI",
+        "description": "Modelo operacional, tableros de KPIs"
+      },
+      {
+        "title": "Estrategia de Personal y Capacidad",
+        "description": "Ejecución de procesos y capacitación del personal"
+      },
+      {
+        "title": "Optimización de Ingresos y Procesos",
+        "description": "Estrategias de gestión de ingresos y optimización de procesos"
+      }
+    ]
+  },
+  "methodology": {
+    "title": "Nuestro Enfoque Estructurado",
+    "subtitle": "",
+    "steps": [
+      {
+        "title": "Diagnosticar",
+        "description": "Revisión de datos y mapeo de flujos de trabajo"
+      },
+      {
+        "title": "Diseñar",
+        "description": "Modelo operacional, tableros de KPIs"
+      },
+      {
+        "title": "Implementar",
+        "description": "Ejecución de procesos y capacitación del personal"
+      },
+      {
+        "title": "Sostener",
+        "description": "Monitoreo y mejora continua"
+      }
+    ]
+  },
+  "results": {
+    "title": "Resultados e Impacto Comprobados",
+    "subtitle": "Nuestros clientes logran consistentemente mejoras medibles y duraderas en las operaciones de imagen y el rendimiento financiero.",
+    "items": [
+      "25-40% de mejora en el rendimiento de imagen y tiempos de atención al paciente",
+      "15-30% de aumento en las tasas de utilización de equipos en todas las modalidades",
+      "Mejoras en la captura de ingresos de $500K-$2M anuales",
+      "Reducción del tiempo de entrega de informes hasta en un 50%",
+      "Mejora en los puntajes de satisfacción de radiólogos y tecnólogos",
+      "Cumplimiento optimizado con los estándares de ACR y Joint Commission"
+    ],
+    "stats": [
+      { "value": "40%", "label": "Mejora en Rendimiento" },
+      { "value": "$2M+", "label": "Ingresos Recuperados" },
+      { "value": "50%", "label": "Informes Más Rápidos" },
+      { "value": "100+", "label": "Proyectos Entregados" }
+    ]
+  },
+  "whyEgm": {
+    "title": "¿Por Qué EGM Consultant?",
+    "subtitle": "En un panorama de consultoría saturado, EGM se distingue por su enfoque singular, metodologías probadas y un compromiso inquebrantable con resultados medibles para el cliente.",
+    "imagePlaceholder": "Imagen del Equipo / Oficina",
+    "items": [
+      {
+        "title": "Enfoque Exclusivo en la Industria",
+        "description": "Trabajamos exclusivamente en imagen médica — sin generalistas, sin curvas de aprendizaje. Cada compromiso se beneficia de una profunda experiencia en el dominio."
+      },
+      {
+        "title": "Enfoque Basado en Datos",
+        "description": "Nuestras recomendaciones se basan en análisis de datos rigurosos, benchmarking y metodologías basadas en evidencia."
+      },
+      {
+        "title": "De Operadores a Consultores",
+        "description": "Nuestro equipo ha gestionado operaciones de imagen de primera mano. Entendemos sus desafíos porque los hemos vivido."
+      },
+      {
+        "title": "Resultados Medibles",
+        "description": "Definimos KPIs claros desde el primer día y seguimos el progreso a lo largo de cada compromiso. Sin entregables vagos."
+      }
+    ]
+  },
+  "ctaBlock": {
+    "title": "¿Listo para Transformar sus Operaciones de Imagen?",
+    "subtitle": "Agende una consulta gratuita para discutir sus desafíos y descubrir cómo EGM Consultant puede ofrecer mejoras medibles a su organización.",
+    "cta1": "Agendar Consulta",
+    "cta2": "Conocer Nuestro Enfoque"
+  },
+  "footer": {
+    "description": "Consultoría estratégica para organizaciones de imagen médica que buscan excelencia operativa y crecimiento sostenible.",
+    "servicesTitle": "Servicios",
+    "servicesLinks": ["Estrategia y Planificación", "Optimización de Operaciones", "Ciclo de Ingresos", "Asesoría Tecnológica"],
+    "companyTitle": "Empresa",
+    "companyLinks": {
+      "about": "Nosotros",
+      "methodology": "Metodología",
+      "insights": "Perspectivas",
+      "contact": "Contacto"
+    },
+    "contactTitle": "Contáctenos",
+    "copyright": "EGM Consultant. Todos los derechos reservados."
+  },
+  "servicesPage": {
+    "title": "Nuestros Servicios",
+    "subtitle": "Soluciones de consultoría diseñadas para optimizar cada aspecto de sus operaciones de imagen médica.",
+    "items": [
+      { "title": "Estrategia y Planificación", "desc": "Hojas de ruta estratégicas integrales alineadas con los objetivos organizacionales.", "detail": "Desarrollamos planes estratégicos específicos para servicios de diagnóstico por imágenes, alineando la operación clínica, la inversión tecnológica y los objetivos financieros de la organización." },
+      { "title": "Optimización de Operaciones", "desc": "Rediseño estratégico de flujos clínicos y administrativos basado en datos.", "detail": "Mejoramos el desempeño integral de los servicios de diagnóstico por imágenes mediante el análisis profundo de procesos, utilización de equipos y desempeño del personal, implementando modelos operativos orientados a maximizar productividad, eficiencia y calidad asistencial." },
+      { "title": "Gestión de Costos y Estructura Económica", "desc": "Optimización del gasto en función de la producción y capacidad instalada.", "detail": "Asesoramos a servicios de diagnóstico por imágenes en la optimización de su estructura de costos, alineando insumos, personal e inversión en activos con el volumen real de producción y la demanda proyectada." },
+      { "title": "Asesoría Tecnológica", "desc": "Orientación independiente en PACS, IA e infraestructura de TI en imagenología.", "detail": "Brindamos asesoría tecnológica neutral e independiente para la toma de decisiones en sistemas de imagen, asegurando que las inversiones en tecnología estén alineadas con la estrategia clínica, operativa y financiera de la organización." }
+    ],
+    "comingSoon": "Contenido detallado próximamente.",
+    "cta": "Discuta Sus Necesidades"
+  },
+  "industriesPage": {
+    "title": "Industrias que Servimos",
+    "subtitle": "Experiencia profunda en todo el espectro de organizaciones de imagen médica.",
+    "items": ["Hospitales y Sistemas de Salud", "Centros de Imagen Ambulatoria", "Grupos de Radiología"],
+    "comingSoon": "Contenido detallado próximamente."
+  },
+  "methodologyPage": {
+    "title": "Nuestra Metodología",
+    "subtitle": "Un enfoque probado de cuatro fases que ofrece mejoras medibles y sostenibles.",
+    "steps": [
+      { "num": "01", "title": "Diagnosticar", "desc": "Evaluación integral de operaciones actuales, entrevistas con partes interesadas y análisis de datos." },
+      { "num": "02", "title": "Diseñar", "desc": "Arquitectura de solución personalizada con KPIs claros y hoja de ruta de implementación." },
+      { "num": "03", "title": "Implementar", "desc": "Ejecución práctica con gestión del cambio, capacitación y refinamiento iterativo." },
+      { "num": "04", "title": "Sostener", "desc": "Monitoreo de rendimiento, marcos de mejora continua y transferencia de conocimientos." }
+    ]
+  },
+  "insightsPage": {
+    "title": "Perspectivas",
+    "subtitle": "Perspectivas expertas sobre estrategia, operaciones y tecnología de imagen médica.",
+    "articles": [
+      { "title": "5 Estrategias para Reducir los Tiempos de Entrega de Imagen", "category": "Operaciones" },
+      { "title": "Mejores Prácticas del Ciclo de Ingresos para Radiología", "category": "Ingresos" },
+      { "title": "El Futuro de la IA en las Operaciones de Imagen Médica", "category": "Tecnología" },
+      { "title": "Benchmarking del Rendimiento de su Departamento de Imagen", "category": "Estrategia" },
+      { "title": "Gestión del Cambio en la Transformación de Imagen", "category": "Liderazgo" },
+      { "title": "Estrategias de Crecimiento para Centros de Imagen Ambulatoria", "category": "Estrategia" }
+    ],
+    "comingSoon": "Próximamente",
+    "imagePlaceholder": "Imagen del Artículo"
+  },
+  "aboutPage": {
+    "title": "Sobre EGM Consultant",
+    "subtitle": "Firma especializada en optimización estratégica de servicios de diagnóstico por imágenes.",
+    "introP1": "EGM Consultant es una firma especializada en optimización estratégica de servicios de diagnóstico por imágenes. Acompañamos a organizaciones de salud en la transformación de sus operaciones, integrando excelencia clínica, eficiencia operativa y sostenibilidad financiera.",
+    "introP2": "Combinamos experiencia práctica en gestión directa de departamentos de imagen con metodología de consultoría estratégica basada en datos. Esta doble perspectiva —operativa y analítica— nos permite diseñar soluciones realistas, medibles y orientadas a resultados.",
+    "introP3": "Nuestro enfoque no se limita a recomendar: estructuramos planes accionables que generan impacto tangible en productividad, rentabilidad y calidad asistencial.",
+    "missionTitle": "Nuestra Misión",
+    "missionP1": "Elevar el estándar de los servicios de diagnóstico por imágenes mediante consultoría estratégica basada en datos, optimizando procesos, tecnología e inversión para construir operaciones eficientes, sostenibles y de alto desempeño.",
+    "visionTitle": "Nuestra Visión",
+    "visionP1": "Ser referentes en transformación estratégica de servicios de imagenología, contribuyendo al desarrollo de organizaciones de salud más eficientes, innovadoras y preparadas para los desafíos del entorno sanitario moderno.",
+    "imagePlaceholder": "Foto del Equipo"
+  },
+  "contactPage": {
+    "title": "Contáctenos",
+    "subtitle": "¿Listo para transformar sus operaciones de imagen? Iniciemos una conversación.",
+    "formTitle": "Agendar una Consulta",
+    "firstName": "Nombre",
+    "lastName": "Apellido",
+    "email": "Correo Electrónico",
+    "organization": "Organización",
+    "message": "¿Cómo podemos ayudarle?",
+    "send": "Enviar Mensaje",
+    "infoTitle": "Contáctenos",
+    "emailLabel": "Correo",
+    "phoneLabel": "Teléfono",
+    "followLabel": "Síguenos"
+  }
+}

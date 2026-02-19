@@ -1,0 +1,218 @@
+{
+  "topBar": {
+    "tagline": "Transforming Medical Imaging Operations Through Strategic Excellence"
+  },
+  "nav": {
+    "services": "Services",
+    "methodology": "Methodology",
+    "insights": "Insights",
+    "about": "About",
+    "contact": "Contact",
+    "cta": "Book a Consultation"
+  },
+  "hero": {
+    "subtitle": "Medical Imaging Strategy & Operations",
+    "titleStart": "Strategic Medical",
+    "titleHighlight": "Imaging",
+    "titleEnd": "Consulting",
+    "description": "Optimizing workflow, improving productivity, and enhancing financial performance across imaging departments and healthcare networks.",
+    "cta1": "Book a Discovery Call",
+    "cta2": "Download Capability Statement",
+    "imageAlt": "Strategic business meeting between healthcare executives"
+  },
+  "problems": {
+    "title": "The Operational Challenges Facing Imaging Centers",
+    "subtitle": "Imaging operations face complex challenges that can impede efficiency and profitability:",
+    "learnMore": "Learn More",
+    "items": [
+      {
+        "title": "Inefficient Flows",
+        "description": "Fragmented processes and manual bottlenecks slow down imaging throughput, increasing patient wait times and reducing department capacity."
+      },
+      {
+        "title": "Underutilized Capacity",
+        "description": "Gapital performance, coralite repont to drug-sssessare haxpenting imaging equipment capacity."
+      },
+      {
+        "title": "Revenue Leakage & Lack of KPIs",
+        "description": "Revenue management tracking and KPI dashboards to prevent financial losses and improve operational oversight."
+      }
+    ]
+  },
+  "services": {
+    "title": "What We Do",
+    "subtitle": "Our services resolve operational challenges, delivering measurable results across strategies, operations, and performance.",
+    "viewAll": "View All Services",
+    "learnMore": "Learn More",
+    "items": [
+      {
+        "title": "Workflow Optimization",
+        "description": "Data review & workflow mapping"
+      },
+      {
+        "title": "Operational Performance & KPI Systems",
+        "description": "Operational model, KPI dashboards"
+      },
+      {
+        "title": "Capacity Staffing Strategy",
+        "description": "Process execution & staff training"
+      },
+      {
+        "title": "Revenue & Process Optimization",
+        "description": "Revenue management and process optimization strategies"
+      }
+    ]
+  },
+  "methodology": {
+    "title": "Our Structured Approach",
+    "subtitle": "",
+    "steps": [
+      {
+        "title": "Diagnose",
+        "description": "Data review & workflow mapping"
+      },
+      {
+        "title": "Design",
+        "description": "Operational model, KPI dashboards"
+      },
+      {
+        "title": "Implement",
+        "description": "Process execution & staff training"
+      },
+      {
+        "title": "Sustain",
+        "description": "Monitoring & continuous improvement"
+      }
+    ]
+  },
+  "results": {
+    "title": "Proven Results & Impact",
+    "subtitle": "Our clients consistently achieve measurable, lasting improvements in imaging operations and financial performance.",
+    "items": [
+      "25-40% improvement in imaging throughput and patient turnaround times",
+      "15-30% increase in equipment utilization rates across modalities",
+      "Revenue capture improvements of $500K-$2M annually",
+      "Reduction in report turnaround time by up to 50%",
+      "Enhanced radiologist and technologist satisfaction scores",
+      "Streamlined compliance with ACR and Joint Commission standards"
+    ],
+    "stats": [
+      { "value": "40%", "label": "Throughput Improvement" },
+      { "value": "$2M+", "label": "Revenue Recovered" },
+      { "value": "50%", "label": "Faster Reports" },
+      { "value": "100+", "label": "Projects Delivered" }
+    ]
+  },
+  "whyEgm": {
+    "title": "Why EGM Consultant?",
+    "subtitle": "In a crowded consulting landscape, EGM stands apart through singular focus, proven methodologies, and an unwavering commitment to measurable client outcomes.",
+    "imagePlaceholder": "Team / Office Image",
+    "items": [
+      {
+        "title": "Industry-Exclusive Focus",
+        "description": "We work exclusively in medical imaging — no generalists, no learning curves. Every engagement benefits from deep domain expertise."
+      },
+      {
+        "title": "Data-Driven Approach",
+        "description": "Our recommendations are grounded in rigorous data analysis, benchmarking, and evidence-based methodologies."
+      },
+      {
+        "title": "Operator-Turned-Consultants",
+        "description": "Our team has managed imaging operations firsthand. We understand your challenges because we've lived them."
+      },
+      {
+        "title": "Measurable Outcomes",
+        "description": "We define clear KPIs from day one and track progress throughout every engagement. No vague deliverables."
+      }
+    ]
+  },
+  "ctaBlock": {
+    "title": "Ready to Transform Your Imaging Operations?",
+    "subtitle": "Schedule a complimentary consultation to discuss your challenges and discover how EGM Consultant can deliver measurable improvements to your organization.",
+    "cta1": "Book a Consultation",
+    "cta2": "Learn Our Approach"
+  },
+  "footer": {
+    "description": "Strategic consulting for medical imaging organizations seeking operational excellence and sustainable growth.",
+    "servicesTitle": "Services",
+    "servicesLinks": ["Strategy & Planning", "Operations Optimization", "Revenue Cycle", "Technology Advisory"],
+    "companyTitle": "Company",
+    "companyLinks": {
+      "about": "About Us",
+      "methodology": "Methodology",
+      "insights": "Insights",
+      "contact": "Contact"
+    },
+    "contactTitle": "Get in Touch",
+    "copyright": "EGM Consultant. All rights reserved."
+  },
+  "servicesPage": {
+    "title": "Our Services",
+    "subtitle": "Tailored consulting solutions designed to optimize every aspect of your medical imaging operations.",
+    "items": [
+      { "title": "Strategy & Planning", "desc": "Comprehensive strategic roadmaps aligned with organizational goals.", "detail": "We develop strategic plans specific to diagnostic imaging services, aligning clinical operations, technology investment, and the organization's financial objectives." },
+      { "title": "Operations Optimization", "desc": "Data-driven workflow redesign to maximize throughput." },
+      { "title": "Cost Management & Economic Structure", "desc": "Expenditure optimization based on production volume and installed capacity.", "detail": "We advise diagnostic imaging services on optimizing their cost structure, aligning supplies, personnel, and asset investment with actual production volume and projected demand." },
+      { "title": "Technology Advisory", "desc": "Vendor-neutral guidance on PACS, AI, and imaging IT." }
+    ],
+    "comingSoon": "Detailed content coming soon.",
+    "cta": "Discuss Your Needs"
+  },
+  "industriesPage": {
+    "title": "Industries We Serve",
+    "subtitle": "Deep expertise across the full spectrum of medical imaging organizations.",
+    "items": ["Hospital & Health Systems", "Outpatient Imaging Centers", "Radiology Groups"],
+    "comingSoon": "Detailed content coming soon."
+  },
+  "methodologyPage": {
+    "title": "Our Methodology",
+    "subtitle": "A proven four-phase approach that delivers measurable, sustainable improvements.",
+    "steps": [
+      { "num": "01", "title": "Diagnose", "desc": "Comprehensive assessment of current operations, stakeholder interviews, and data analysis." },
+      { "num": "02", "title": "Design", "desc": "Custom solution architecture with clear KPIs and implementation roadmap." },
+      { "num": "03", "title": "Implement", "desc": "Hands-on execution with change management, training, and iterative refinement." },
+      { "num": "04", "title": "Sustain", "desc": "Performance monitoring, continuous improvement frameworks, and knowledge transfer." }
+    ]
+  },
+  "insightsPage": {
+    "title": "Insights",
+    "subtitle": "Expert perspectives on medical imaging strategy, operations, and technology.",
+    "articles": [
+      { "title": "5 Strategies to Reduce Imaging Turnaround Times", "category": "Operations" },
+      { "title": "Revenue Cycle Best Practices for Radiology", "category": "Revenue" },
+      { "title": "The Future of AI in Medical Imaging Operations", "category": "Technology" },
+      { "title": "Benchmarking Your Imaging Department Performance", "category": "Strategy" },
+      { "title": "Change Management in Imaging Transformation", "category": "Leadership" },
+      { "title": "Outpatient Imaging Center Growth Strategies", "category": "Strategy" }
+    ],
+    "comingSoon": "Coming Soon",
+    "imagePlaceholder": "Article Image"
+  },
+  "aboutPage": {
+    "title": "About EGM Consultant",
+    "subtitle": "Specialized firm in strategic optimization of diagnostic imaging services.",
+    "introP1": "EGM Consultant is a firm specialized in the strategic optimization of diagnostic imaging services. We accompany healthcare organizations in transforming their operations, integrating clinical excellence, operational efficiency, and financial sustainability.",
+    "introP2": "We combine hands-on experience in direct management of imaging departments with data-driven strategic consulting methodology. This dual perspective — operational and analytical — allows us to design realistic, measurable, and results-oriented solutions.",
+    "introP3": "Our approach goes beyond recommending: we structure actionable plans that generate tangible impact on productivity, profitability, and care quality.",
+    "missionTitle": "Our Mission",
+    "missionP1": "To elevate the standard of diagnostic imaging services through data-driven strategic consulting, optimizing processes, technology, and investment to build efficient, sustainable, and high-performance operations.",
+    "visionTitle": "Our Vision",
+    "visionP1": "To be leaders in the strategic transformation of imaging services, contributing to the development of more efficient, innovative healthcare organizations prepared for the challenges of the modern health environment.",
+    "imagePlaceholder": "Team Photo"
+  },
+  "contactPage": {
+    "title": "Contact Us",
+    "subtitle": "Ready to transform your imaging operations? Let's start a conversation.",
+    "formTitle": "Book a Consultation",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email",
+    "organization": "Organization",
+    "message": "How can we help?",
+    "send": "Send Message",
+    "infoTitle": "Get in Touch",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "followLabel": "Follow Us"
+  }
+}
